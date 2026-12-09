@@ -4,7 +4,7 @@
 Email Me 👉 ✉️ **akashsonwane902@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working with:**Automonk Technologies
-- 📫 **How to reach me:** akashsonwane362@gmail.com
+- 📫 **How to reach me:** akashsonwane902@gmail.com
 - 😄 **Pronouns:** Akash Sonwane
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
  <!-- Snake Game Repo View -->
