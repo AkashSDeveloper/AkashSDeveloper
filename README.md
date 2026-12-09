@@ -1,9 +1,9 @@
 # 💫 Hi 👋, I'm Akash Sonwane 
 **Full Stack .Net Developer**
 
-Email Me 👉 ✉️ **akashsonwane362@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **akashsonwane902@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working with:** Western Ocean Software Solutions
+- 🔭 **I’m currently working with:**Automonk Technologies
 - 📫 **How to reach me:** akashsonwane362@gmail.com
 - 😄 **Pronouns:** Akash Sonwane
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
